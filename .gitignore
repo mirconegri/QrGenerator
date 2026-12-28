@@ -1,0 +1,8 @@
+# Generated QR code (created in the working directory on every run)
+qrcode.png
+
+# Local virtual environment
+venv/
+
+# Python bytecode
+__pycache__/

@@ -14,5 +14,5 @@ For bugs or suggestions, open an [Issue](https://github.com/mirconegri/QrGenerat
 ## Guidelines
 
 - Keep the tool dependency-light and offline: it must work with no network calls and no configuration.
-- Test your change by running `python import_qr_code.py` with a sample URL and scanning the generated `qrcode.png`.
-- Do not commit generated `qrcode.png` files.
+- Test your change by running `python3 import_qr_code.py` (dependencies: `python3 -m pip install "qrcode[pil]"`, Python 3.10+) with a sample URL and scanning the generated `qrcode.png`.
+- Do not commit generated `qrcode.png` files or your `venv/` — `.gitignore` already covers both.
